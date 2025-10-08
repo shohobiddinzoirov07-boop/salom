@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #2A5A5D;
+}
+.box{ 
+    width: 636px;
+    background-color: #311313;
+    text-align: center;
+    /* max-width: ; */
+    margin: 30px auto;
+    padding: 10px;
+}
+.title{ 
+    color: #FFFF;
+    font-size: 64px;
+}
